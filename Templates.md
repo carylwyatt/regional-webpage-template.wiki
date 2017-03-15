@@ -1,5 +1,6 @@
 ## Version 1.0
 **DEPRECATED as of January 2017. Jump ahead to [Version 2.0](#version2)**
+
 *LibGuides doesn't make it easy to update the template with any regularity (say, for testing purposes), so I'm working on hosting CSS (only during testing) on Google Drive.* 
 
 The template that is currently is place, version 1.0, was cobbled together in an act of desperation. 
