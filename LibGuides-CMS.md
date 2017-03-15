@@ -1,4 +1,4 @@
-##Admin Stuff
+## Admin Stuff
 You have to be an admin user in order to touch the stuff I'm going to explain in this guide. If you're not an admin and think you should be, contact John Fribley or Page Cotton. They can hook you up.
 
 ### Groups
@@ -8,4 +8,4 @@ With so many different ways of doing things, it was important that each region h
 
 The group that our website lives in is called "Regional Website Pages" and can be found under Admin > Groups. In order to see anything regarding the group, you have to click on the icon of paper/pencil for "Edit Group".
 
-##Look & Feel
+## Look & Feel
