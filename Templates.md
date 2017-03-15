@@ -1,4 +1,5 @@
 ## Version 1.0
+**DEPRECATED as of January 2017. Jump ahead to [Version 2.0](#version2)**
 *LibGuides doesn't make it easy to update the template with any regularity (say, for testing purposes), so I'm working on hosting CSS (only during testing) on Google Drive.* 
 
 The template that is currently is place, version 1.0, was cobbled together in an act of desperation. 
@@ -13,5 +14,5 @@ And that's how we got here. The website looks more or less like it used to, but 
 
 The current template is a bit of a mess. Keep in mind that I literally copied the old website page for page. It uses jQuery to redirect sections of the template depending on whether you're on the home page or not, which is not technically a good thing to do, but that was our only choice with limited options from LG CMS. In the future, the homepage won't be so radically different from the rest of the pages, which will eliminate the need for that bit of code and the precious seconds of load time it steals. 
 
-## Version 2.0
+## Version 2.0<a href="version2"></a>
 Way better! But still a mess.
