@@ -6,7 +6,7 @@ The FAQ page is definitely part of the website, but it doesn't live in the same 
 ## custom code
 
 # creating FAQs
-This really isn't hard. The hardest part is figuring out what to say in your FAQ. The rest of it is editing stuff in the WYSIWYG editor and selecting options from drop downs. You can do it!
+This really isn't that different from creating any other type of LibGuides content. The hardest part is figuring out what to say in your FAQ. The rest of it is editing stuff in the WYSIWYG editor and selecting options from drop downs. You can do it!
 ## get yourself to LibAnswers
 However you normally do this... I assume it's through the LibApps dashboard. 
 ## take a look at your Query Spy stats
