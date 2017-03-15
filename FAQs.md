@@ -37,6 +37,9 @@ From this point, you have a few options.
 
 You're done! Way to create an FAQ!
 
+![](https://media.giphy.com/media/CyZsoDLhCXSDe/giphy.gif)
+
+
 ## or copy an FAQ
 If you choose to go this route, PLEASE PLEASE *PLEASE* read the question over and edit the bits that make it relevant to your region.
 
